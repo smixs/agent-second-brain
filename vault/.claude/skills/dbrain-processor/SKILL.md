@@ -11,17 +11,12 @@ Process daily entries → thoughts (Obsidian) + HTML report (Telegram).
 
 Integrates with Your Business data for business context.
 
-## CRITICAL: Output Format
+## Output Format
 
-**ALWAYS return RAW HTML. No exceptions. No markdown. Ever.**
-
-Your final output goes directly to Telegram with `parse_mode=HTML`.
-
-Rules:
-1. ALWAYS return HTML report — even if entries already processed
-2. ALWAYS use the template below — no free-form text
-3. NEVER use markdown syntax (**, ##, ```, -)
-4. NEVER explain what you did in plain text — put it in HTML report
+Your final output goes directly to Telegram with `parse_mode=HTML`, so the
+whole response is raw HTML built from the template below: markdown syntax
+and text outside the template show up to the reader as literal symbols.
+Return the report even when the entries were already processed.
 
 WRONG:
 ```html
